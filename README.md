@@ -48,7 +48,7 @@
 
 | 图标 | 工具 | 官方地址 | 下载链接 | 版本 | 介绍 |
 |-|-|-|-|-|-|
-| <img src="icons/Android/Tools/Scene.png" width="24"> | Scene | [官网](https://omarea.com/#/) | [官网下载](https://omarea.com/#/platform) |[![release](https://img.shields.io/badge/release-v9.3.8-blue)](https://omarea.com/#/platform)| 手机性能调控工具箱 |
+| <img src="icons/Android/Tools/Scene.png" width="24"> | Scene | [官网](https://omarea.com/#/) | [官网下载](https://omarea.com/#/platform) |[![release](https://img.shields.io/badge/release-v2026.11-blue)](https://omarea.com/#/platform)| 手机性能调控工具箱 |
 
 ---
 
